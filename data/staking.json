@@ -1,16 +1,10 @@
 {
- "generatedAt": "2026-12-15T00:07:49.973Z",
- "byReceiver": {
-  "sudqZuGgMfWd9DTFRv2odTqzTqUVuvGUqAkXrT1m8MqH9Ppdp": 229448.55095671437,
-  "suc8PxJuhzqcGfjKgU21mc7YkYLGhwMPUF8tQDyVqooDTojkh": 11821.494589632928,
-  "sucXYcTxVFquB7QETwQxqnMwupEnrSR343YrVkFzygZks1A7n": 119999.99999999999,
-  "sueNb5VCFrG542rRbKyxyehphPBSCzJDp2zz5AiDpnTr9Lamk": 261208.3391696747,
-  "sufsauNryV1w2D6Q6jgaRtZAngJfR5bRYaUV6oKbPfkg4cFi2": 120000
- },
+ "generatedAt": "2026-12-16T01:48:13.271Z",
+ "byReceiver": {},
  "totals": {
-  "receivers": 32,
-  "staking": 5,
-  "stakedAI3": 742478.384716022,
-  "xdmToConsensusAI3": 22747686.980975486
+  "receivers": 0,
+  "staking": 0,
+  "stakedAI3": 0,
+  "xdmToConsensusAI3": 0
  }
 }
